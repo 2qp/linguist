@@ -1,3 +1,403 @@
+## [0.0.14] - 2026-12-14
+
+#### ARM Assembly
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "armasm"
+  ],
+  "color": "#eeeebb",
+  "extensions": [
+    ".s"
+  ],
+  "group": "Assembly",
+  "language_id": 97814729,
+  "tm_scope": "source.armasm",
+  "type": "programming"
+}
+```
+
+#### Artistic Style Configuration
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "properties",
+  "aliases": [
+    "astyle",
+    "astylerc"
+  ],
+  "codemirror_mime_type": "text/x-properties",
+  "codemirror_mode": "properties",
+  "color": "#8ea8ff",
+  "filenames": [
+    ".astylerc"
+  ],
+  "language_id": 254551626,
+  "tm_scope": "source.astylerc",
+  "type": "data"
+}
+```
+
+#### BBC BASIC
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "bbcbasic"
+  ],
+  "color": "#004499",
+  "extensions": [
+    ".bas"
+  ],
+  "language_id": 980104359,
+  "tm_scope": "source.bbcbasic",
+  "type": "programming"
+}
+```
+
+#### CLLE
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "control language",
+    "ile cl"
+  ],
+  "color": "#00C0C0",
+  "extensions": [
+    ".clle",
+    ".clp"
+  ],
+  "language_id": 128466777,
+  "tm_scope": "source.cl",
+  "type": "programming"
+}
+```
+
+#### Compact
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#3d6bfc",
+  "extensions": [
+    ".compact"
+  ],
+  "language_id": 150469806,
+  "tm_scope": "source.compact",
+  "type": "programming"
+}
+```
+
+#### DAX
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "data analysis expressions"
+  ],
+  "color": "#F7E17C",
+  "extensions": [
+    ".dax"
+  ],
+  "language_id": 968586875,
+  "tm_scope": "source.dax",
+  "type": "programming"
+}
+```
+
+#### DataFlex
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#ff5f1f",
+  "extensions": [
+    ".pkg"
+  ],
+  "language_id": 677000987,
+  "tm_scope": "source.dataflex",
+  "type": "programming"
+}
+```
+
+#### Device Modeling Language
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "DML"
+  ],
+  "color": "#0068B5",
+  "extensions": [
+    ".dml"
+  ],
+  "language_id": 806438883,
+  "tm_scope": "source.dml",
+  "type": "programming"
+}
+```
+
+#### Dune
+- [+] ADDED   : `filenames` -> 
+`dune`
+- [+] ADDED   : `filenames` -> 
+`dune-workspace`
+
+#### Fortran Free Form
+- [+] ADDED   : `aliases` -> 
+```json
+[
+  "f90"
+]
+```
+
+#### HLASM
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#2ba84a",
+  "extensions": [
+    ".asm"
+  ],
+  "language_id": 266785623,
+  "tm_scope": "source.hlasm",
+  "type": "programming"
+}
+```
+
+#### INI
+- [+] ADDED   : `filenames` -> 
+`.perlcriticrc`
+
+#### Indent Profile
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "indent"
+  ],
+  "color": "#54463a",
+  "filenames": [
+    ".indent.pro"
+  ],
+  "language_id": 1064163815,
+  "tm_scope": "source.indent-profile",
+  "type": "data"
+}
+```
+
+#### Lumerical Script
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "extensions": [
+    ".lsf"
+  ],
+  "language_id": 214100541,
+  "tm_scope": "source.lumscript",
+  "type": "programming"
+}
+```
+
+#### Maple
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "mpl"
+  ],
+  "color": "#00476d",
+  "extensions": [
+    ".maple",
+    ".mpl"
+  ],
+  "language_id": 605847501,
+  "tm_scope": "source.maple",
+  "type": "programming"
+}
+```
+
+#### MoonBit
+- [+] ADDED   : `filenames` -> 
+`pkg.generated.mbti`
+
+#### Nextflow
+- [*] CHANGED : `color` from 
+`#3ac486` to 
+`#0DC09D`
+
+#### Option List
+- [+] ADDED   : `filenames` -> 
+`.perltidyrc`
+
+#### PL/I
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "pl1",
+    "pli"
+  ],
+  "color": "#0f62fe",
+  "extensions": [
+    ".pli",
+    ".pl1"
+  ],
+  "fs_name": "PLI",
+  "language_id": 78087571,
+  "tm_scope": "source.pli",
+  "type": "programming"
+}
+```
+
+#### Scala
+- [+] ADDED   : `extensions` -> 
+`.mill`
+
+#### Silverstripe Templates
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#005AE1",
+  "extensions": [
+    ".ss"
+  ],
+  "language_id": 332108002,
+  "tm_scope": "text.html.ss",
+  "type": "markup"
+}
+```
+
+#### Skip
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#dea584",
+  "extensions": [
+    ".sk"
+  ],
+  "language_id": 574768600,
+  "tm_scope": "source.skip",
+  "type": "programming"
+}
+```
+
+#### Skript
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#FF9800",
+  "extensions": [
+    ".sk"
+  ],
+  "language_id": 754733364,
+  "tm_scope": "source.skript",
+  "type": "programming"
+}
+```
+
+#### Starlark
+- [+] ADDED   : `extensions` -> 
+`.MODULE.bazel`
+
+#### Unity3D Asset
+- [+] ADDED   : `extensions` -> 
+`.wlt`
+
+#### Veryl
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#27a357",
+  "extensions": [
+    ".veryl"
+  ],
+  "language_id": 735748450,
+  "tm_scope": "source.veryl",
+  "type": "programming"
+}
+```
+
+#### Vim9 Script
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "vim9",
+    "vim9script"
+  ],
+  "color": "#007030",
+  "extensions": [
+    ".vim",
+    ".vim9"
+  ],
+  "language_id": 534204182,
+  "tm_scope": "source.vim9",
+  "type": "programming"
+}
+```
+
+#### XML
+- [+] ADDED   : `extensions` -> 
+`.wsb`
+
+#### env-spec
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "color": "#f59956",
+  "filenames": [
+    ".env.schema"
+  ],
+  "language_id": 124121082,
+  "tm_scope": "source.env-spec",
+  "type": "data"
+}
+```
+
+#### lsFusion
+- [+] ADDED   : `root` -> 
+```json
+{
+  "ace_mode": "text",
+  "aliases": [
+    "lsf"
+  ],
+  "color": "#2DC1F7",
+  "extensions": [
+    ".lsf"
+  ],
+  "language_id": 738602892,
+  "tm_scope": "source.lsf",
+  "type": "programming"
+}
+```
+
+#### mdsvex
+- [*] CHANGED : `tm_scope` from 
+`none` to 
+`text.html.pfm`
+
+---
+
 ## [0.0.13] - 2026-11-22
 
 #### APL
