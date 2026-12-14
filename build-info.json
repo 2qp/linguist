@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-22T04:40:30Z",
-  "hash": "05e20bd736808a9e468ae1546e1a3b518b95fa215ee6f746903f7e164a9fd37b",
+  "generated_at": "2026-12-14T14:59:45Z",
+  "hash": "bd94f41e98cbba24ccd0aa4349fa785a908e0a00dafdca878b14ba3d14f2b0ef",
   "source": "https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml?raw=true",
   "workflow_run": {
-    "run_id": 44985989850,
+    "run_id": 49315481968,
     "run_attempt": 1,
     "workflow_id": "linguist-sync",
     "repository": "2qp/linguist",
-    "run_number": 45,
-    "trigger": "schedule"
+    "run_number": 50,
+    "trigger": "workflow_dispatch"
   },
   "upstream": {
-    "updated_at": "2026-11-16T10:25:41Z"
+    "updated_at": "2026-12-02T11:31:29Z"
   },
   "workflow_inputs": {
     "force_generate": false,
-    "bypass": false,
-    "removals": false,
-    "consistency": false
+    "bypass": true,
+    "removals": true,
+    "consistency": true
   }
 }
